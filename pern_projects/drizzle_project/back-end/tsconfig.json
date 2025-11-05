@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",                       // Modül sistemi ESNext (ESM) olarak ayarlanıyor
+    "target": "ES2020",                       // Derlenecek JS sürümü: ES2020
+    "moduleResolution": "node",               // Modül çözümleme node.js tarzında
+    "esModuleInterop": true,                  // CommonJS ile ESM uyumu sağlar
+    "allowSyntheticDefaultImports": true,     // Varsayılan export yoksa bile "import x from" kullanımına izin verir
+    "outDir": "./dist",                       // Derlenmiş dosyaların çıkış klasörü
+    "strict": true,                           // Strict type checking açılır
+    "skipLibCheck": true,                     // @types paketlerinin tip denetimi atlanır
+    "resolveJsonModule": true,                // JSON dosyalarının import edilmesine izin verir
+    "forceConsistentCasingInFileNames": true, // Dosya adlarında küçük/büyük harf tutarlılığını zorunlu kılar
+    "noEmit": false,                          // Derleme sırasında JS çıktısı üretilsin
+    "isolatedModules": true,                  // Her dosyayı bağımsız modül gibi işler
+    "baseUrl": ".",                           // Proje kökünü base URL yapar
+    "paths": {
+      "*": ["node_modules/*"]                 // Kütüphaneleri node_modules klasöründen çözer
+    }
+  }
+}
